@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Generated outputs (big & machine-specific)
+data/output/
+
+# Local input files (usually user-specific)
+# If you want to version a template, keep a separate example file.
+data/input/*.csv
+data/input/*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ffmpeg debug dumps we created
+/data/output/encoders*.txt
+/data/output/filters*.txt
